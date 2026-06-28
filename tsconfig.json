@@ -1,0 +1,4 @@
+{
+  "extends": "./crm-frontend/tsconfig.json",
+  "include": ["crm-frontend/**/*.ts", "crm-frontend/**/*.tsx"]
+}
